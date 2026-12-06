@@ -1,0 +1,47 @@
+/* Essential Events Calendar – default styling. Can be turned off under Events > Settings. */
+
+.eec-list { --eec-accent: currentColor; --eec-muted: #6b6b6b; --eec-line: #e3e3e3; margin: 0 0 2em; }
+
+.eec-month { font-size: 1.1em; text-transform: capitalize; margin: 2em 0 .5em; padding-bottom: .4em; border-bottom: 2px solid var(--eec-line); }
+.eec-list .eec-month:first-child { margin-top: 0; }
+
+.eec-item { display: flex; gap: 1.25em; align-items: flex-start; padding: 1.1em 0; border-bottom: 1px solid var(--eec-line); }
+
+.eec-badge { flex: 0 0 3.6em; text-align: center; line-height: 1.1; border: 1px solid var(--eec-line); border-radius: 6px; padding: .4em 0; }
+.eec-badge span { display: block; }
+.eec-dow, .eec-mon { font-size: .75em; text-transform: uppercase; letter-spacing: .05em; color: var(--eec-muted); }
+.eec-day { font-size: 1.6em; font-weight: 700; }
+
+.eec-thumb { flex: 0 0 9em; }
+.eec-thumb img { display: block; width: 100%; height: 6.5em; object-fit: cover; border-radius: 4px; }
+
+.eec-body { flex: 1; min-width: 0; }
+.eec-cats { font-size: .8em; text-transform: uppercase; letter-spacing: .05em; color: var(--eec-muted); margin-bottom: .2em; }
+.eec-title { font-size: 1.15em; margin: 0 0 .25em; line-height: 1.3; }
+.eec-title a { text-decoration: none; }
+.eec-title a:hover { text-decoration: underline; }
+.eec-meta { font-size: .9em; color: var(--eec-muted); }
+.eec-meta span + span::before { content: "·"; margin: 0 .45em; }
+.eec-excerpt { margin: .5em 0 0; font-size: .95em; }
+
+.eec-pagination { display: flex; flex-wrap: wrap; gap: .35em; margin: 1.5em 0; }
+.eec-pagination .page-numbers { padding: .35em .75em; border: 1px solid var(--eec-line); border-radius: 4px; text-decoration: none; }
+.eec-pagination .current { font-weight: 700; border-color: currentColor; }
+
+/* Losse eventpagina */
+.eec-single { margin: 0 0 1.5em; }
+.eec-image img { display: block; width: 100%; height: auto; margin-bottom: 1em; }
+.eec-details { display: grid; grid-template-columns: max-content 1fr; gap: .35em 1em; margin: 0; padding: 1em 1.25em; background: rgba(0, 0, 0, .035); border-radius: 6px; }
+.eec-details dt { font-weight: 700; margin: 0; }
+.eec-details dd { margin: 0; }
+
+.eec-other-dates { margin-top: 2em; padding-top: 1em; border-top: 1px solid #e3e3e3; }
+.eec-other-dates h3 { font-size: 1.05em; margin: 0 0 .5em; }
+.eec-other-dates ul { list-style: none; margin: 0; padding: 0; columns: 2 12em; }
+.eec-other-dates li { margin: 0 0 .25em; }
+
+@media (max-width: 600px) {
+	.eec-thumb { display: none; }
+	.eec-details { grid-template-columns: 1fr; }
+	.eec-details dd { margin-bottom: .5em; }
+}

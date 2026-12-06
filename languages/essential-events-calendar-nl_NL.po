@@ -1,0 +1,295 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Essential Events Calendar 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "time with optional suffix, e.g. \"%s uur\" in Dutch"
+msgid "%s"
+msgstr "%s uur"
+
+msgid "(past)"
+msgstr "(voorbij)"
+
+msgid "+ Add date"
+msgstr "+ Datum toevoegen"
+
+msgid "+ New organizer…"
+msgstr "+ Nieuwe organisator…"
+
+msgid "+ New venue…"
+msgstr "+ Nieuwe plek…"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "URL slug"
+msgstr "Adres (slug)"
+
+msgid "Event image"
+msgstr "Afbeelding"
+
+msgid "Set event image"
+msgstr "Afbeelding instellen"
+
+msgid "Show the event image above the event details (leave off if your theme already does this)"
+msgstr "Afbeelding tonen boven de eventgegevens (uit laten als je thema dat al doet)"
+
+msgid "Remove event image"
+msgstr "Afbeelding verwijderen"
+
+msgid "All events"
+msgstr "Alle events"
+
+msgid "Starts on"
+msgstr "Begint op"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "Categories"
+msgstr "Categorieën"
+
+msgid "This event also takes place on:"
+msgstr "Deze activiteit vindt ook plaats op:"
+
+msgid "Lasts several days? End date:"
+msgstr "Duurt meerdere dagen? Einddatum:"
+
+msgid "Once"
+msgstr "Eenmalig"
+
+msgid "Every"
+msgstr "Elke"
+
+msgid "There are no upcoming events at the moment."
+msgstr "Er staan op dit moment geen activiteiten in de agenda."
+
+msgid "Event"
+msgstr "Event"
+
+msgid "View event"
+msgstr "Event bekijken"
+
+msgid "Edit event"
+msgstr "Event bewerken"
+
+msgid "Events"
+msgstr "Events"
+
+msgid "Event settings"
+msgstr "Events instellingen"
+
+msgid "Events per page"
+msgstr "Events per pagina"
+
+msgid "Search events"
+msgstr "Events zoeken"
+
+msgid "Extra dates besides the start date above. Start and end times are the same."
+msgstr "Extra data naast de begindatum hierboven. Begin- en eindtijd zijn hetzelfde."
+
+msgid "No end date? Then the series keeps going; the list shows it as far ahead as set under Settings."
+msgstr "Geen einddatum? Dan loopt de reeks door; het overzicht toont hem zo ver vooruit als ingesteld bij Instellingen."
+
+msgid "No events found"
+msgstr "Geen events gevonden"
+
+msgid "No events found in Trash"
+msgstr "Geen events in de prullenbak"
+
+msgid "No organizers found"
+msgstr "Geen organisatoren gevonden"
+
+msgid "No venues found"
+msgstr "Geen plekken gevonden"
+
+msgid "Details"
+msgstr "Gegevens"
+
+msgid "All day"
+msgstr "Hele dag"
+
+msgid "All day (no times)"
+msgstr "Hele dag (geen tijden)"
+
+msgid "Repeats regularly"
+msgstr "Herhaalt regelmatig"
+
+msgid "Recurrence"
+msgstr "Herhaling"
+
+msgid "Show recurrences ahead"
+msgstr "Herhalingen vooruit tonen"
+
+msgid "Time"
+msgstr "Hoe laat"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Later »"
+msgstr "Later »"
+
+msgid "Leave empty for a single-day event."
+msgstr "Leeg laten als het event op één dag is."
+
+msgid "Maximum number of upcoming dates at the bottom of a recurring event. 0 = hide."
+msgstr "Maximum aantal aankomende data onderaan een herhalend event. 0 = niet tonen."
+
+msgid "More info"
+msgstr "Meer info"
+
+msgid "More info (link)"
+msgstr "Meer info (link)"
+
+msgid "Organizer name"
+msgstr "Naam van de organisator"
+
+msgid "Venue name"
+msgstr "Naam van de plek"
+
+msgid "Add event"
+msgstr "Nieuw event"
+
+msgid "Add new event"
+msgstr "Nieuw event toevoegen"
+
+msgid "Add new category"
+msgstr "Nieuwe categorie"
+
+msgid "Add organizer"
+msgstr "Nieuwe organisator"
+
+msgid "Add new organizer"
+msgstr "Nieuwe organisator toevoegen"
+
+msgid "Add venue"
+msgstr "Nieuwe plek"
+
+msgid "Add new venue"
+msgstr "Nieuwe plek toevoegen"
+
+msgid "On specific dates"
+msgstr "Op losse data"
+
+msgid "Organizer"
+msgstr "Organisator"
+
+msgid "Edit organizer"
+msgstr "Organisator bewerken"
+
+msgid "Organizers"
+msgstr "Organisatoren"
+
+msgid "Other dates on event page"
+msgstr "Overige data op eventpagina"
+
+msgid "City"
+msgstr "Plaats"
+
+msgid "Venue"
+msgstr "Plek"
+
+msgid "Edit venue"
+msgstr "Plek bewerken"
+
+msgid "Venue and organizer"
+msgstr "Plek en organisator"
+
+msgid "Venues"
+msgstr "Plekken"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Use the plugin's default styling"
+msgstr "Standaard opmaak van de plugin gebruiken"
+
+msgid "Tip: create a regular page with the same slug and put [essential_events_calendar] on it. That page becomes your events overview."
+msgstr "Tip: maak een gewone pagina met dezelfde slug en zet daar [essential_events_calendar] op. Die pagina is dan je agenda-overzicht."
+
+msgid "For recurring events without an end date. Moves along automatically every day."
+msgstr "Voor herhalende events zonder einddatum. Schuift elke dag vanzelf op."
+
+msgid "Where"
+msgstr "Waar"
+
+msgid "When"
+msgstr "Wanneer"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Website (optional)"
+msgstr "Website (optioneel)"
+
+msgid "Display"
+msgstr "Weergave"
+
+msgid "day(s)"
+msgstr "dag(en)"
+
+msgid "year(s)"
+msgstr "jaar"
+
+msgid "month(s)"
+msgstr "maand(en)"
+
+msgid "months"
+msgstr "maanden"
+
+msgid "with optional:"
+msgstr "met optioneel:"
+
+msgid "at"
+msgstr "om"
+
+msgid "until %s"
+msgstr "t/m %s"
+
+msgid "to"
+msgstr "tot"
+
+msgid "until"
+msgstr "tot en met"
+
+msgid "remove"
+msgstr "verwijderen"
+
+msgid "week(s)"
+msgstr "week/weken"
+
+msgid "« Earlier"
+msgstr "« Eerder"
+
+msgid "— None —"
+msgstr "— Geen —"
+
+msgid "%d date"
+msgid_plural "%d dates"
+msgstr[0] "%d datum"
+msgstr[1] "%d data"
+
+msgid "Every day"
+msgid_plural "Every %d days"
+msgstr[0] "Elke dag"
+msgstr[1] "Elke %d dagen"
+
+msgid "Every week"
+msgid_plural "Every %d weeks"
+msgstr[0] "Elke week"
+msgstr[1] "Elke %d weken"
+
+msgid "Every month"
+msgid_plural "Every %d months"
+msgstr[0] "Elke maand"
+msgstr[1] "Elke %d maanden"
+
+msgid "Every year"
+msgid_plural "Every %d years"
+msgstr[0] "Elk jaar"
+msgstr[1] "Elke %d jaar"
