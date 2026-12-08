@@ -18,6 +18,7 @@ function ltp_eec_defaults() {
 		'other_dates_limit' => 20,
 		'show_image_single' => 0,
 		'load_css'          => 1,
+		'categories'        => 'own', // 'own' = separate event categories, 'post' = the normal WordPress post categories.
 	);
 }
 
@@ -89,6 +90,11 @@ function ltp_eec_register_post_types() {
 		),
 	) );
 
+	// Categories: either the normal post categories, or a separate set just for events.
+	if ( 'category' === ltp_eec_taxonomy() ) {
+		register_taxonomy_for_object_type( 'category', LTP_EEC_EVENT );
+		return;
+	}
 	register_taxonomy( LTP_EEC_CATEGORY, LTP_EEC_EVENT, array(
 		'labels'            => array(
 			'name'          => __( 'Categories', 'essential-events-calendar' ),
@@ -102,6 +108,11 @@ function ltp_eec_register_post_types() {
 		'show_in_rest'      => true,
 		'rewrite'           => false,
 	) );
+}
+
+// The taxonomy events use for categories, based on the setting.
+function ltp_eec_taxonomy() {
+	return 'post' === ltp_eec_option( 'categories' ) ? 'category' : LTP_EEC_CATEGORY;
 }
 
 /*
@@ -348,7 +359,7 @@ function ltp_eec_query( array $args ) {
 	if ( $a['category'] ) {
 		// Look up the category IDs first (cached by WordPress), then one join on term_relationships.
 		$tt_ids = get_terms( array(
-			'taxonomy'   => LTP_EEC_CATEGORY,
+			'taxonomy'   => ltp_eec_taxonomy(),
 			'slug'       => array_map( 'sanitize_title', explode( ',', (string) $a['category'] ) ),
 			'fields'     => 'tt_ids',
 			'hide_empty' => false,

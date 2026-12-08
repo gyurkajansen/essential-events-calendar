@@ -3,7 +3,7 @@
 	Plugin Name: Essential Events Calendar
 	Plugin URI:  https://latetotheparty.nl/
 	Description: A simple, clear events calendar: events with date, time, venue, organizer and recurrence. No tickets, no prices.
-	Version:     0.9.0
+	Version:     0.9.1
 	Author:      Gyurka Jansen
 	Author URI:  https://gyurka.nl/
 	Requires at least: 6.5
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LTP_EEC_VERSION', '0.9.0' );
+define( 'LTP_EEC_VERSION', '0.9.1' );
 define( 'LTP_EEC_EVENT', 'eec_event' );
 define( 'LTP_EEC_VENUE', 'eec_venue' );
 define( 'LTP_EEC_ORGANIZER', 'eec_organizer' );

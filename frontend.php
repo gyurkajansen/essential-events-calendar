@@ -73,7 +73,7 @@ function ltp_eec_list_item( $o, $show_image, $show_excerpt ) {
 	$ts    = ltp_eec_ts( $o->start_at );
 	$url   = 'none' === $e['type'] ? get_permalink( $o->event_id ) : ltp_eec_occurrence_url( $o );
 	$venue = ltp_eec_venue_text( $e['venue_id'] );
-	$cats  = get_the_terms( $o->event_id, LTP_EEC_CATEGORY );
+	$cats  = get_the_terms( $o->event_id, ltp_eec_taxonomy() );
 
 	$h  = '<article class="eec-item">';
 	$h .= '<div class="eec-badge"><span class="eec-dow">' . esc_html( wp_date( 'D', $ts ) ) . '</span><span class="eec-day">' . esc_html( wp_date( 'j', $ts ) ) . '</span><span class="eec-mon">' . esc_html( wp_date( 'M', $ts ) ) . '</span></div>';

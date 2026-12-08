@@ -1,6 +1,6 @@
 # Essential Events Calendar
 
-Version: 0.9.0
+Version: 0.9.1
 
 A simple, clear calendar for WordPress: events with date, time, location, organizer, and recurrence, without tickets or prices.
 
@@ -28,6 +28,9 @@ Author URI:  https://gyurka.nl/
 * (Extra feature) ability to use translations
 
 # Version History
+
+## 0.9.1
+* Added setting for categories
 
 ## 0.9.0
 * Recurrence

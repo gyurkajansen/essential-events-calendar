@@ -386,6 +386,7 @@ function ltp_eec_settings_sanitize( $in ) {
 		'other_dates_limit' => max( 0, min( 200, (int) ( $in['other_dates_limit'] ?? $d['other_dates_limit'] ) ) ),
 		'show_image_single' => empty( $in['show_image_single'] ) ? 0 : 1,
 		'load_css'          => empty( $in['load_css'] ) ? 0 : 1,
+		'categories'        => ( $in['categories'] ?? '' ) === 'post' ? 'post' : 'own',
 	);
 	if ( $out['slug'] !== ltp_eec_option( 'slug' ) ) {
 		update_option( 'ltp_eec_flush', 1 );
@@ -435,6 +436,14 @@ function ltp_eec_settings_page() {
 					<th><label for="eec-od"><?php esc_html_e( 'Other dates on event page', 'essential-events-calendar' ); ?></label></th>
 					<td><input id="eec-od" type="number" min="0" max="200" class="small-text" name="<?php echo esc_attr( $n ); ?>[other_dates_limit]" value="<?php echo esc_attr( $o['other_dates_limit'] ); ?>">
 						<p class="description"><?php esc_html_e( 'Maximum number of upcoming dates at the bottom of a recurring event. 0 = hide.', 'essential-events-calendar' ); ?></p></td>
+				</tr>
+				<tr>
+					<th><?php esc_html_e( 'Categories', 'essential-events-calendar' ); ?></th>
+					<td>
+						<label><input type="radio" name="<?php echo esc_attr( $n ); ?>[categories]" value="own" <?php checked( $o['categories'], 'own' ); ?>> <?php esc_html_e( 'Separate event categories (Events > Categories)', 'essential-events-calendar' ); ?></label><br>
+						<label><input type="radio" name="<?php echo esc_attr( $n ); ?>[categories]" value="post" <?php checked( $o['categories'], 'post' ); ?>> <?php esc_html_e( 'The normal post categories (Posts > Categories)', 'essential-events-calendar' ); ?></label>
+						<p class="description"><?php esc_html_e( 'Categories already assigned are kept when you switch, but only the chosen set is shown and used.', 'essential-events-calendar' ); ?></p>
+					</td>
 				</tr>
 				<tr>
 					<th><?php esc_html_e( 'Display', 'essential-events-calendar' ); ?></th>
